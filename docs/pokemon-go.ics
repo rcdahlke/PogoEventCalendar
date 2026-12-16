@@ -6,22 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Pokémon GO Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:pokemon-champions-celebration-event-2026@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
-DTSTART:20261208T160000Z
-DTEND:20261215T020000Z
-SUMMARY:Pokémon Champions Celebration Event 2026
-URL:https://leekduck.com/events/pokemon-champions-celebration-event-2026/
-DESCRIPTION:Encounter event-themed wild Pokémon including Charmander\, Mud
- kip\, and Bagon\, with raids featuring bosses that may have Special Backgr
- ounds. Transfer Pokémon to Pokémon HOME and visit Pokémon Champions for
-  mailbox gifts\, and spin PokéStops or open Gifts for event-themed sticke
- rs.\n\nhttps://leekduck.com/events/pokemon-champions-celebration-event-202
- 6/
-END:VEVENT
-BEGIN:VEVENT
 UID:minior-showers-geminids-2026@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20261211T230000Z
 DTEND:20261217T055900Z
 SUMMARY:Minior Showers: Geminids 2026
@@ -36,7 +22,7 @@ DESCRIPTION:Minior (Red Core) debuts in the Northern Hemisphere and Minior
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20261226T170000Z
 DTEND:20261226T230000Z
 SUMMARY:Chingling Hatch Day
@@ -49,21 +35,20 @@ DESCRIPTION:Chingling hatches more frequently from 2 km Eggs with an increa
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20261222T160000Z
 DTEND:20261229T020000Z
 SUMMARY:Winter Holiday 2026
 URL:https://leekduck.com/events/winter-holiday-2026/
-DESCRIPTION:Tangela\, Tangrowth\, Paldean Wooper\, and Clodsire debut weari
- ng holiday attire\, alongside Shiny Rolycoly. Mega Glalie can reach Super 
- Max Level and learn Ice Beam+ while Mega Evolved. Participate in event rai
- ds\, field research\, and the GO Pass: Winter Holiday with additional task
- s unlocking on December 25.\n\nhttps://leekduck.com/events/winter-holiday-
- 2026/
+DESCRIPTION:Shiny Rolycoly debuts\, and Tangela\, Tangrowth\, Paldean Woope
+ r\, and Clodsire appear wearing holiday attire. Mega Glalie can reach Supe
+ r Max Level and use the Charged Attack Ice Beam+. Additional GO Pass tasks
+  become available on December 25\, 2026.\n\nhttps://leekduck.com/events/wi
+ nter-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Treecko Community Day Classic
@@ -78,7 +63,7 @@ DESCRIPTION:Treecko will appear more frequently in the wild with an increas
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20261229T160000Z
 DTEND:20270105T020000Z
 SUMMARY:New Year's 2027
@@ -90,19 +75,41 @@ DESCRIPTION:Choose a branching Timed Research path for rewards and encounte
  duck.com/events/new-years-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-marathon-warming-up-2027@pokemon-go-calendar
+DTSTAMP:20261216T044645Z
+DTSTART:20270105T160000Z
+DTEND:20270112T020000Z
+SUMMARY:Winter Marathon: Warming Up
+URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
+DESCRIPTION:https://leekduck.com/events/winter-marathon-warming-up-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:January Community Day
 URL:https://leekduck.com/events/january-communityday2027/
-DESCRIPTION:Stay tuned for more details regarding the January Community Day
-  event taking place from 2:00 PM to 5:00 PM Local Time.\n\nhttps://leekduc
- k.com/events/january-communityday2027/
+DESCRIPTION:Charcadet appears more frequently in the wild with increased Sh
+ iny chances and potential Special Backgrounds. Evolve Charcadet during the
+  event to get Armarouge with Armor Cannon or Ceruledge with Bitter Blade\,
+  requiring specific buddy battle tasks until 9:00 p.m. local time. Enjoy b
+ onuses including extended Lure Modules\, trade bonuses\, snapshot surprise
+ s\, and Community Ambassador Timed Research.\n\nhttps://leekduck.com/event
+ s/january-communityday2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:gone-fishing-2027@pokemon-go-calendar
+DTSTAMP:20261216T044645Z
+DTSTART:20270119T160000Z
+DTEND:20270126T020000Z
+SUMMARY:Gone Fishing
+URL:https://leekduck.com/events/gone-fishing-2027/
+DESCRIPTION:https://leekduck.com/events/gone-fishing-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270206T200000Z
 DTEND:20270206T230000Z
 SUMMARY:February Community Day
@@ -112,7 +119,7 @@ DESCRIPTION:Stay tuned for more details regarding the February Community Da
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -127,7 +134,7 @@ DESCRIPTION:Celebrate the Alola region with event-exclusive features includ
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -143,7 +150,7 @@ DESCRIPTION:Attend Ultra Night with a separate add-on ticket for special ev
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
@@ -158,7 +165,7 @@ DESCRIPTION:Attend Pokémon GO Tour: Alola in Los Angeles to encounter Type
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
@@ -173,7 +180,7 @@ DESCRIPTION:Attend Ultra Night with a ticket add-on for special evening gam
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270227T160000Z
 DTEND:20270301T000000Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
@@ -186,7 +193,7 @@ DESCRIPTION:Type: Null makes its Pokémon GO debut in five-star raids and f
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270503T220000Z
 DTEND:20270509T045900Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
@@ -200,7 +207,7 @@ DESCRIPTION:Explore by starlight from 5:00 p.m. to 9:00 p.m. local time dai
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270728T220000Z
 DTEND:20270803T045900Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
@@ -216,7 +223,7 @@ DESCRIPTION:Encounter Minior in its Meteor Form in the wild during the Sout
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20261215T074238Z
+DTSTAMP:20261216T044645Z
 DTSTART:20270810T220000Z
 DTEND:20270816T045900Z
 SUMMARY:Minior Showers: Perseids 2027
