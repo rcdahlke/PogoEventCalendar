@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokémon GO Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20261226T170000Z
 DTEND:20261226T230000Z
 SUMMARY:Chingling Hatch Day
@@ -20,7 +20,7 @@ DESCRIPTION:Chingling hatches more frequently from 2 km Eggs with an increa
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20261222T160000Z
 DTEND:20261229T020000Z
 SUMMARY:Winter Holiday 2026
@@ -33,7 +33,7 @@ DESCRIPTION:Shiny Rolycoly debuts\, and Tangela\, Tangrowth\, Paldean Woope
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Treecko Community Day Classic
@@ -48,7 +48,7 @@ DESCRIPTION:Treecko will appear more frequently in the wild with an increas
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20261229T160000Z
 DTEND:20270105T020000Z
 SUMMARY:New Year's 2027
@@ -61,7 +61,7 @@ DESCRIPTION:Choose a branching Timed Research path for rewards and encounte
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270105T160000Z
 DTEND:20270112T020000Z
 SUMMARY:Winter Marathon: Warming Up
@@ -74,7 +74,7 @@ DESCRIPTION:Shiny Clobbopus makes its Pokémon GO debut in 5 km Eggs\, Fiel
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Charcadet Community Day
@@ -89,16 +89,22 @@ DESCRIPTION:Charcadet appears more frequently in the wild with increased Sh
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270119T160000Z
 DTEND:20270126T020000Z
 SUMMARY:Gone Fishing
 URL:https://leekduck.com/events/gone-fishing-2027/
-DESCRIPTION:https://leekduck.com/events/gone-fishing-2027/
+DESCRIPTION:Wishiwashi makes its Pokémon GO debut in Party Play encounters
+  and changes form based on remaining HP\, while Shiny Tatsugiri debuts in 
+ regional raids. Rainy Lure Modules attract event-themed Pokémon\, and Don
+ dozo and Pyukumuku also appear in raids. A GO Pass offers rewards and mile
+ stone bonuses\, featuring no daily GO Point limits from January 23 at 10 a
+ m to January 25\, 2027 at 8 pm local time.\n\nhttps://leekduck.com/events/
+ gone-fishing-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270206T200000Z
 DTEND:20270206T230000Z
 SUMMARY:February Community Day
@@ -108,7 +114,7 @@ DESCRIPTION:Stay tuned for more details regarding the February Community Da
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -123,7 +129,7 @@ DESCRIPTION:Celebrate the Alola region with event-exclusive features includ
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -139,7 +145,7 @@ DESCRIPTION:Attend Ultra Night with a separate add-on ticket for special ev
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
@@ -154,7 +160,7 @@ DESCRIPTION:Attend Pokémon GO Tour: Alola in Los Angeles to encounter Type
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
@@ -169,7 +175,7 @@ DESCRIPTION:Attend Ultra Night with a ticket add-on for special evening gam
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270227T160000Z
 DTEND:20270301T000000Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
@@ -182,7 +188,7 @@ DESCRIPTION:Type: Null makes its Pokémon GO debut in five-star raids and f
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270503T220000Z
 DTEND:20270509T045900Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
@@ -196,7 +202,7 @@ DESCRIPTION:Explore by starlight from 5:00 p.m. to 9:00 p.m. local time dai
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270728T220000Z
 DTEND:20270803T045900Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
@@ -212,11 +218,17 @@ DESCRIPTION:Encounter Minior in its Meteor Form in the wild during the Sout
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20261218T161655Z
+DTSTAMP:20261219T152913Z
 DTSTART:20270810T220000Z
 DTEND:20270816T045900Z
 SUMMARY:Minior Showers: Perseids 2027
 URL:https://leekduck.com/events/minior-showers-perseids-2027/
-DESCRIPTION:https://leekduck.com/events/minior-showers-perseids-2027/
+DESCRIPTION:Explore by starlight for a chance to encounter Minior in its Me
+ teor Form in the wild\, with increased encounter rates from 5:00 p.m. to 9
+ :00 p.m. local time daily. Catching Minior awards 1\,000 Stardust. Minior 
+ begins battles in its Meteor Form with higher defense and changes form whe
+ n its health drops below 50% in battles against Team GO Rocket\, team lead
+ ers\, or in the GO Battle League.\n\nhttps://leekduck.com/events/minior-sh
+ owers-perseids-2027/
 END:VEVENT
 END:VCALENDAR
