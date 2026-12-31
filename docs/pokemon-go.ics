@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokémon GO Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Treecko Community Day Classic
@@ -22,20 +22,21 @@ DESCRIPTION:Treecko will appear more frequently in the wild with increased
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20261229T160000Z
 DTEND:20270105T020000Z
 SUMMARY:New Year's 2027
 URL:https://leekduck.com/events/new-years-2027/
-DESCRIPTION:Choose a branching Timed Research path for rewards including XP
- \, Stardust\, and encounters with Abra\, Aipom\, or Popplio\, with increas
- ed shiny chances. Hatch baby Pokémon from 2 km Eggs\, battle costumed Pok
- émon in 1-star raids\, and enjoy an increased guaranteed Lucky trade limi
- t from 45 to 55.\n\nhttps://leekduck.com/events/new-years-2027/
+DESCRIPTION:Choose a branching Timed Research path with tasks for Abra\, Ai
+ pom\, or Popplio\, featuring increased shiny chances and rewards like XP a
+ nd Stardust. Battle costumed Pokémon in one-star raids\, hatch baby Poké
+ mon from 2 km Eggs\, and receive a different Daily Adventure Egg starting 
+ January 1. Enjoy a higher guaranteed Lucky trade limit of up to 55.\n\nhtt
+ ps://leekduck.com/events/new-years-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270105T160000Z
 DTEND:20270112T020000Z
 SUMMARY:Winter Marathon: Warming Up
@@ -49,7 +50,7 @@ DESCRIPTION:Hatch event-themed 5 km Eggs featuring Clobbopus making its shi
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Charcadet Community Day
@@ -64,7 +65,7 @@ DESCRIPTION:Charcadet appears more often in the wild with increased Shiny c
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270119T160000Z
 DTEND:20270126T020000Z
 SUMMARY:Gone Fishing
@@ -77,7 +78,7 @@ DESCRIPTION:Wishiwashi makes its Pokémon GO debut in Party Play encounters
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270206T200000Z
 DTEND:20270206T230000Z
 SUMMARY:February Community Day
@@ -86,7 +87,7 @@ DESCRIPTION:https://leekduck.com/events/february-communityday2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -100,7 +101,7 @@ DESCRIPTION:Join the Alola region celebration featuring Type: Null in five-
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -116,7 +117,7 @@ DESCRIPTION:Ticket holders can participate in Ultra Beast Raid Timed Resear
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
@@ -129,7 +130,7 @@ DESCRIPTION:Ticket holders can encounter Type: Null in five-star raids and
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
@@ -145,40 +146,62 @@ DESCRIPTION:Attend Ultra Night for special evening gameplay\, a live set wi
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270227T160000Z
 DTEND:20270301T000000Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
-DESCRIPTION:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
+DESCRIPTION:Type: Null makes its Pokémon GO debut in five-star raids and f
+ ree Special Research\, along with Shiny Comfey hatching from 10 km eggs an
+ d four new costumed Pikachu appearing in one-star raids. All trainers can 
+ encounter the four guardian deities via incense\, while ticket holders enj
+ oy increased shiny chances\, double incense duration\, up to nine daily ra
+ id passes\, and exclusive research leading to Shiny Poipole.\n\nhttps://le
+ ekduck.com/events/pokemon-go-tour-alola-global-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270503T220000Z
 DTEND:20270509T045900Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
 URL:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
-DESCRIPTION:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
+DESCRIPTION:Encounter Minior in its Meteor Form in the wild during the even
+ t and receive 1\,000 Stardust for catching it. Shooting stars light up the
+  in-game sky from 5:00 p.m. to 9:00 p.m. local time daily\, offering incre
+ ased chances to encounter Minior. Minior begins battles in its Meteor Form
+  with higher Defense\, changing form to expose its core when health drops 
+ below 50%.\n\nhttps://leekduck.com/events/minior-showers-eta-aquariids-202
+ 7/
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270728T220000Z
 DTEND:20270803T045900Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
 URL:https://leekduck.com/events/minior-showers-southern-delta-aquariids-202
  7/
-DESCRIPTION:https://leekduck.com/events/minior-showers-southern-delta-aquar
- iids-2027/
+DESCRIPTION:Encounter Minior in its Meteor Form in the wild\, with an incre
+ ased chance of encountering Minior from 5:00 p.m. to 9:00 p.m. local time 
+ each day as shooting stars light up the in-game sky. Receive 1\,000 Stardu
+ st for catching Minior. Minior begins battles in its Meteor Form and chang
+ es form to expose its core when its health drops below 50% during battles 
+ with Team GO Rocket\, team leaders\, or in the GO Battle League.\n\nhttps:
+ //leekduck.com/events/minior-showers-southern-delta-aquariids-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20261230T231049Z
+DTSTAMP:20261231T175607Z
 DTSTART:20270810T220000Z
 DTEND:20270816T045900Z
 SUMMARY:Minior Showers: Perseids 2027
 URL:https://leekduck.com/events/minior-showers-perseids-2027/
-DESCRIPTION:https://leekduck.com/events/minior-showers-perseids-2027/
+DESCRIPTION:Encounter Minior in its Meteor Form in the wild\, with increase
+ d encounter rates from 5:00 p.m. to 9:00 p.m. local time daily. Catching M
+ inior awards 1\,000 Stardust. Minior begins battles in Meteor Form and cha
+ nges to expose its core when its health drops below 50% during battles wit
+ h Team GO Rocket\, team leaders\, or in the GO Battle League.\n\nhttps://l
+ eekduck.com/events/minior-showers-perseids-2027/
 END:VEVENT
 END:VCALENDAR
