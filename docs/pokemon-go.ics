@@ -7,7 +7,7 @@ X-WR-CALNAME:Pokémon GO Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270102T200000Z
 DTEND:20270102T230000Z
 SUMMARY:Treecko Community Day Classic
@@ -22,7 +22,7 @@ DESCRIPTION:Treecko will appear more frequently in the wild with increased
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20261229T160000Z
 DTEND:20270105T020000Z
 SUMMARY:New Year's 2027
@@ -36,7 +36,7 @@ DESCRIPTION:Choose a branching Timed Research path with tasks for Abra\, Ai
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270105T160000Z
 DTEND:20270112T020000Z
 SUMMARY:Winter Marathon: Warming Up
@@ -50,7 +50,7 @@ DESCRIPTION:Hatch event-themed 5 km Eggs featuring Clobbopus making its shi
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270116T200000Z
 DTEND:20270116T230000Z
 SUMMARY:Charcadet Community Day
@@ -65,7 +65,7 @@ DESCRIPTION:Charcadet appears more often in the wild with increased Shiny c
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270119T160000Z
 DTEND:20270126T020000Z
 SUMMARY:Gone Fishing
@@ -78,7 +78,7 @@ DESCRIPTION:Wishiwashi makes its Pokémon GO debut in Party Play encounters
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270206T200000Z
 DTEND:20270206T230000Z
 SUMMARY:February Community Day
@@ -87,7 +87,7 @@ DESCRIPTION:https://leekduck.com/events/february-communityday2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -101,7 +101,7 @@ DESCRIPTION:Join the Alola region celebration featuring Type: Null in five-
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
@@ -117,7 +117,7 @@ DESCRIPTION:Ticket holders can participate in Ultra Beast Raid Timed Resear
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
@@ -130,7 +130,7 @@ DESCRIPTION:Ticket holders can encounter Type: Null in five-star raids and
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
@@ -146,7 +146,7 @@ DESCRIPTION:Attend Ultra Night for special evening gameplay\, a live set wi
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270227T160000Z
 DTEND:20270301T000000Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
@@ -161,7 +161,7 @@ DESCRIPTION:Type: Null makes its Pokémon GO debut in five-star raids and f
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270503T220000Z
 DTEND:20270509T045900Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
@@ -176,7 +176,7 @@ DESCRIPTION:Encounter Minior in its Meteor Form in the wild during the even
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270728T220000Z
 DTEND:20270803T045900Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
@@ -192,7 +192,7 @@ DESCRIPTION:Encounter Minior in its Meteor Form in the wild\, with an incre
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20270101T181546Z
+DTSTAMP:20270102T165604Z
 DTSTART:20270810T220000Z
 DTEND:20270816T045900Z
 SUMMARY:Minior Showers: Perseids 2027
